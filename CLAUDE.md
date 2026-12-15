@@ -34,7 +34,7 @@ under the photo stay readable. On phones (≤640px) the photo sits small above
 the name instead.
 
 Each research tag has its own color (`--hue-*` tokens, `.tag-*` classes:
-cl, ml, mcl, tc, he). The card's top stripe takes the color of its tags. The
+cl, ml, de, co, he). The card's top stripe takes the color of its tags. The
 intro no longer has bold colored labels (removed 2026-10-22); the `.hue-*`
 classes are unused for now. A new tag needs a class and a hue in both themes. On the home
 page, Selected publications show each venue as a tile (`.pub__tile`, `.tile-*`)
@@ -123,8 +123,8 @@ If a CSS change doesn't show up, the browser has cached the old stylesheet. Hard
   works towards that through structured autonomy.
 - **Structured autonomy is the goal, not a label.** Don't use it as a heading
   or label in the intro or on cards. The card tag that said "Structured
-  autonomy" became "Human-inspired", then "Transfer/composition" (`.tag-tc`,
-  owner's call, 2026-10-22): one shared tag on the Multi-Role RL and composition cards.
+  autonomy" became "Human-inspired", then "Transfer/composition", and on
+  2026-12-15 was split into Data efficiency and Composition (see the tags below).
 - They work on **continual learning** and **meta-learning**.
 - **Continual learning, i.e. consolidation.** Whatever external memory a model
   has, part of what it learns should become part of the model itself. They are
@@ -154,24 +154,20 @@ If a CSS change doesn't show up, the browser has cached the old stylesheet. Hard
   grader/tutor, and that starts with models that can reproduce the mistakes
   students actually make.
 
-The home-page intro (approved 2026-10-22) reads like a normal website intro:
-**no paper citations, venues or technical detail** (the owner said so). The
-specifics live on the cards and on the long-form page (see Hidden things). In
-order:
+The home-page intro (rewritten 2026-12-15 to match the owner's submitted PhD
+statements, which live in the Fall_26_PhD_SoPs repo) is sparse, with **no paper
+citations, venues or technical detail**. In order:
 1. The advisors.
-2. Overlap and differences between humans and models, and which
-   intuitions transfer. No opening "I study human-inspired…" line: the owner
-   cut it (2026-10-22). Never say "human-like" in the intro.
-3. Most work is continual learning and meta-learning (the owner cut the "two
-   sides" sentence from the intro; the lenses stay on the long-form page).
-   Continual learning asks when and how to take in new information without forgetting;
-   meta-learning asks how to get more out of the same data; long run, models
-   that learn efficiently on their own.
-4. A plain teaching paragraph: they love to teach and have been a TA for four
-   semesters. Grading takes TAs a long time, so they work on training models to
-   give feedback in the meantime. The paragraph ends there; the owner removed
-   an extra clause about reproducing student mistakes. It motivates the "Human
-   errors" card.
+2. Three human abilities (keep learning throughout life, get more out of the
+   same experience, combine what they know to handle something new), and "I
+   work on giving machine learning models these abilities." The site is **not
+   a copy of the SoP**: no restriction/transformation hypothesis (owner,
+   2026-12-15). The SoPs call these lifelong learning, data-efficiency and
+   compositional generalization; CMU/GT/UNC swap the third for decomposition
+   or tool creation, but the site uses composition. Never say "human-like".
+3. One teaching line: four semesters as a TA, and work on models that give
+   students feedback.
+4. The "Read the longer version" link.
 
 Use "I believe" at most once; the owner found repeated "I believe"s too much.
 
@@ -180,8 +176,10 @@ Use "I believe" at most once; the owner found repeated "I believe"s too much.
 The research section is one grid of cards, not grouped under thread headings,
 because most projects span several themes. Each card carries topic tags
 (`.card__tags`) at the top. The tag vocabulary is: Continual learning,
-Meta-learning, Meta-continual learning, Transfer/composition, Human errors.
-Transfer/composition replaced Structured autonomy (2026-10-22).
+Meta-learning, Data efficiency, Composition, Human errors. Since 2026-12-15
+the tags follow the SoP's three abilities (continual learning, data efficiency,
+composition); Meta-learning stays only on the diffusion card, for the MAML link.
+Meta-continual learning and Transfer/composition are retired.
 
 1. **Continual Learning in Diffusion Models.** Tags: Continual learning,
    Meta-learning. Titled this way, not "Trust Region Continual Learning",
@@ -200,21 +198,21 @@ Transfer/composition replaced Structured autonomy (2026-10-22).
    their order: rank-1 Fisher, then the rank-1 EWC penalty with replay forgets
    less, then the conditional MAML equivalence, then the observed faster
    re-learning. Keep it simple.
-2. **Self-Consolidating Language Models (SCoL).** Tag: Meta-continual learning
-   (the owner's label). The same intuition as the
+2. **Self-Consolidating Language Models (SCoL).** Tag: Continual learning
+   (was Meta-continual learning until 2026-12-15). The same intuition as the
    diffusion work, but the Fisher is too expensive at LLM scale, so the model
    learns it (meta-RL picks which layers to update).
 3. **Hierarchical and Incremental Concept Formation (Cobweb, CobwebTM).** Tag:
    Continual learning. This is the external-memory / retrieval side. "Matches or
    beats prior incremental methods" comes from the CobwebTM paper: the owner
    asked for "beats", but the paper says "outperforms or performs competitively".
-4. **Multi-Role Reinforcement Learning.** Tag: Transfer/composition. Note: "People
+4. **Multi-Role Reinforcement Learning.** Tag: Data efficiency. Note: "People
    study the same material in several ways; so can a model." (2026-10-22). The card is "with" MacLellan only, and it
    no longer mentions meta-roles (the model designing its own roles); the owner
    removed both from the CV (2026-10-22). The paper's author list still includes
    Wei Xu. The paper is "Cross-Task Transfer via Multi-Role Reinforcement Learning". It has
    no public link yet, so the Preprint chip is unlinked.
-5. **Test-Time Compositional Generalization.** (renamed from "Generation", 2026-10-22) Tag: Transfer/composition. Note:
+5. **Test-Time Compositional Generalization.** (renamed from "Generation", 2026-10-22) Tag: Composition. Note:
    "People compose familiar concepts freely; here a diffusion model does too."
    (2026-10-22).
 6. **Simulating Student Misconceptions** (with Vijay Ganesh). Tag: Human errors.
