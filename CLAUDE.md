@@ -165,8 +165,8 @@ citations, venues or technical detail**. In order:
    2026-12-15). The SoPs call these lifelong learning, data-efficiency and
    compositional generalization; CMU/GT/UNC swap the third for decomposition
    or tool creation, but the site uses composition. Never say "human-like".
-3. One teaching line: four semesters as a TA, and work on models that give
-   students feedback.
+3. One teaching line, in the owner's words (2026-12-15): "I also love teaching
+   and have spent four semesters as a TA for Automata and Complexity." No colon.
 4. The "Read the longer version" link.
 
 Use "I believe" at most once; the owner found repeated "I believe"s too much.
@@ -231,8 +231,8 @@ matching the paper names used on `publications.html`.
 ## Writing (hidden since 2026-12-15)
 
 The owner hid Writing "for now" on 2026-12-15. All posts sit in `_drafts/`,
-which is not built, so `posts/` is empty and `blog.html` says there are no
-posts. The Writing nav link, the RSS `<link>` (in `index.html` and
+which is not built, so `posts/` is empty. With no posts, `build.py` writes no
+`blog.html` and no `feed.xml`, so the Writing page does not exist at all. The Writing nav link, the RSS `<link>` (in `index.html` and
 `publications.html`) and the intro's "Read the longer version" link
 (`.hero__more`) are commented out, with a note in `index.html`. To bring it
 back: uncomment those, and move the posts back to `posts/`.

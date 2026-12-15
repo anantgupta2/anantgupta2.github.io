@@ -252,8 +252,9 @@ def build() -> None:
         page = BLOG_LINKS.sub("" if p["hide_blog_links"] else r"\1", page)
         (OUT / "blog" / f"{p['slug']}.html").write_text(page, encoding="utf-8")
 
-    # 3. Blog index
+    # With no posts, Writing is hidden: build no blog index and no feed.
     if posts:
+        # 3. Blog index
         items = "\n".join(
             f"""          <li class="postlist__item">
             <a class="postlist__link" href="blog/{p['slug']}.html">
@@ -267,24 +268,22 @@ def build() -> None:
             for p in posts
         )
         listing = f'<ul class="postlist">\n{items}\n        </ul>'
-    else:
-        listing = '<p class="muted">No posts yet — check back soon.</p>'
 
-    (OUT / "blog.html").write_text(render(index_tpl, posts=listing), encoding="utf-8")
+        (OUT / "blog.html").write_text(render(index_tpl, posts=listing), encoding="utf-8")
 
-    # 4. RSS
-    entries = "\n".join(
-        f"""    <item>
+        # 4. RSS
+        entries = "\n".join(
+            f"""    <item>
       <title>{html.escape(p['title'])}</title>
       <link>{SITE_URL}/blog/{p['slug']}.html</link>
       <guid isPermaLink="true">{SITE_URL}/blog/{p['slug']}.html</guid>
       <pubDate>{format_datetime(p['date'])}</pubDate>
       <description>{html.escape(p['summary'])}</description>
     </item>"""
-        for p in posts
-    )
-    (OUT / "feed.xml").write_text(
-        f"""<?xml version="1.0" encoding="UTF-8"?>
+            for p in posts
+        )
+        (OUT / "feed.xml").write_text(
+            f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>{AUTHOR} — Writing</title>
@@ -296,8 +295,8 @@ def build() -> None:
   </channel>
 </rss>
 """,
-        encoding="utf-8",
-    )
+            encoding="utf-8",
+        )
 
     # 5. Cache-busting: tag the CSS and JS links with a hash of their contents,
     # so browsers fetch the new file after every change instead of a stale copy.
