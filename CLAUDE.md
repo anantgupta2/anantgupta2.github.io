@@ -212,8 +212,8 @@ Meta-continual learning and Transfer/composition are retired.
    study the same material in several ways; so can a model." (2026-10-22). The card is "with" MacLellan only, and it
    no longer mentions meta-roles (the model designing its own roles); the owner
    removed both from the CV (2026-10-22). The paper's author list still includes
-   Wei Xu. The paper is "Cross-Task Transfer via Multi-Role Reinforcement Learning". It has
-   no public link yet, so the Preprint chip is unlinked.
+   Wei Xu. The paper is "Cross-Task Transfer via Multi-Role Reinforcement Learning". Its
+   link is https://openreview.net/forum?id=G2opIiGYPk (owner, 2026-12-15).
 5. **Test-Time Compositional Generalization.** (renamed from "Generation", 2026-10-22) Tag: Composition. Note:
    "People compose familiar concepts freely; here a diffusion model does too."
    (2026-10-22).
@@ -263,12 +263,9 @@ and feed (the `<!--blog-->` markers in `_templates/post.html`).
 
 ## Open questions for the owner
 
-- The Multi-Role RL OpenReview link (forum id G2opIiGYPk): OK to link? Not
-  linked yet.
 
 - Contact lists "PhD applications" as a topic. Should it instead say whether
   they are applying (e.g. for Fall 2027), or be dropped?
-- A public link for the Multi-Role RL preprint.
 - A headshot. The current photo is a graduation photo.
 
 ## Environment
