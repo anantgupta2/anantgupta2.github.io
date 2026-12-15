@@ -96,7 +96,9 @@ If a CSS change doesn't show up, the browser has cached the old stylesheet. Hard
   less.
 - The intro credits both advisors: Christopher MacLellan (Teachable AI Lab) and
   Vijay Ganesh (Reasoning and Learning Group). Research is organized by
-  **question, not by advisor**. Each card says who it is "with".
+  **question, not by advisor**. Cards name no advisor (owner,
+  2026-12-15); the meta line shows only "ongoing" where it applies. The intro
+  still credits both advisors.
 
 ### The owner's framing (their words, lightly structured)
 
@@ -208,7 +210,7 @@ Meta-continual learning and Transfer/composition are retired.
    diffusion work, but the Fisher is too expensive at LLM scale, so the model
    learns it (meta-RL picks which layers to update).
 3. **Hierarchical and Incremental Concept Formation (Cobweb, CobwebTM).** Tag:
-   Continual learning. This is the external-memory / retrieval side. "Matches or
+   Continual learning. No note (owner, 2026-12-15). This is the external-memory / retrieval side. "Matches or
    beats prior incremental methods" comes from the CobwebTM paper: the owner
    asked for "beats", but the paper says "outperforms or performs competitively".
 4. **Multi-Role Reinforcement Learning.** Tag: Data efficiency. Its meta line
@@ -221,7 +223,8 @@ Meta-continual learning and Transfer/composition are retired.
    link is https://openreview.net/forum?id=G2opIiGYPk (owner, 2026-12-15).
 5. **Test-Time Compositional Generalization.** (renamed from "Generation", 2026-10-22) Tag: Composition. No note (dropped
    2026-12-15, like Multi-Role RL).
-6. **Simulating Student Misconceptions** (with Vijay Ganesh). Tag: Human errors.
+6. **Simulating Student Misconceptions** (Vijay Ganesh; ongoing). Tag: Human errors. No note (owner,
+   2026-12-15).
    The idea: if models can reproduce the errors people make, those errors can
    benchmark and train models. The task is **single-turn**, and the card says so.
    It is described simply as "a counterfactual generation problem".
