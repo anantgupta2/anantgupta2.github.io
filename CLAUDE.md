@@ -90,8 +90,8 @@ If a CSS change doesn't show up, the browser has cached the old stylesheet. Hard
 
 - **Describe the core idea of each work, not the owner's personal
   contributions.** Avoid "I designed…" or "I led…".
-- Most cards have a short note (`.card__why`) on how the work relates to the
-  owner's goals. **Keep it to one line.**
+- Cards have no notes (`.card__why`); the owner removed them all
+  (2026-12-15). The style still exists if one comes back: **one line**.
 - **Be concise.** The owner has repeatedly cut wording down. When unsure, write
   less.
 - The intro credits both advisors: Christopher MacLellan (Teachable AI Lab) and
