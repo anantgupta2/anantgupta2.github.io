@@ -79,6 +79,8 @@ If a CSS change doesn't show up, the browser has cached the old stylesheet. Hard
 - The News dates are confirmed by the owner. Leave them alone.
 - The Putnam 2022 Honorable Mention stays.
 - Contact section only. No meeting scheduler (Calendly etc.).
+- Contact no longer lists PhD applications as a topic; they are submitted
+  (owner, 2026-12-15).
 - The Service section is service only, with no mentoring entries.
 
 ## How to write about the research
@@ -264,8 +266,6 @@ and feed (the `<!--blog-->` markers in `_templates/post.html`).
 ## Open questions for the owner
 
 
-- Contact lists "PhD applications" as a topic. Should it instead say whether
-  they are applying (e.g. for Fall 2027), or be dropped?
 - A headshot. The current photo is a graduation photo.
 
 ## Environment
