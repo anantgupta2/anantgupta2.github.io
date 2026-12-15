@@ -206,7 +206,9 @@ Meta-continual learning and Transfer/composition are retired.
    Continual learning. This is the external-memory / retrieval side. "Matches or
    beats prior incremental methods" comes from the CobwebTM paper: the owner
    asked for "beats", but the paper says "outperforms or performs competitively".
-4. **Multi-Role Reinforcement Learning.** Tag: Data efficiency. Note: "People
+4. **Multi-Role Reinforcement Learning.** Tag: Data efficiency. Its meta line
+   is just "ongoing", with no advisor: the project moved from MacLellan to
+   Vijay Ganesh, and the owner chose to drop the "with" (2026-12-15). Note: "People
    study the same material in several ways; so can a model." (2026-10-22). The card is "with" MacLellan only, and it
    no longer mentions meta-roles (the model designing its own roles); the owner
    removed both from the CV (2026-10-22). The paper's author list still includes
@@ -226,28 +228,24 @@ Meta-continual learning and Transfer/composition are retired.
 Each card ends with `.card__links` chips pointing to the papers. Keep card titles
 matching the paper names used on `publications.html`.
 
-## Writing
+## Writing (hidden since 2026-12-15)
 
-The Writing page (`blog.html`) is live and in the menu (turned on
-2026-10-22). The owner wants it to tie their work together. It lists every
-post in `posts/`, newest first; same-day posts sort by filename, descending.
-- **Long-form research page**: `posts/2026-10-15-how-my-work-fits-together.md`.
-  It is the "extended view" of all their work and isn't on the main page. It is
-  organized by the two lenses and may cite papers. It leaves out the hidden
-  Debuggers project, SCoL, Cobweb and student misconceptions (the owner cut
-  SCoL and the page's intro line and closing link themselves). The home page links to
-  it with a small "Read the longer version" link at the end of the intro
-  (`.hero__more`).
-- **Views page**: `posts/2026-10-15-continual-and-meta-learning.md`. It covers
-  where the owner thinks continual learning and meta-learning should go, in
-  plain, human language. Structured autonomy may be named here. Only the
-  Writing page links to it.
-- **"A fixed dataset has more signal than one pass extracts"** (2026-09-28): the
-  owner took it off the list (2026-10-22). It sits in `_drafts/`, which is not
-  built. Move it back to `posts/` to publish it.
-- `blog_links: hide` in a post's frontmatter still drops the links to the
-  Writing page and feed (the `<!--blog-->` markers in `_templates/post.html`).
-  No post uses it now.
+The owner hid Writing "for now" on 2026-12-15. All posts sit in `_drafts/`,
+which is not built, so `posts/` is empty and `blog.html` says there are no
+posts. The Writing nav link, the RSS `<link>` (in `index.html` and
+`publications.html`) and the intro's "Read the longer version" link
+(`.hero__more`) are commented out, with a note in `index.html`. To bring it
+back: uncomment those, and move the posts back to `posts/`.
+
+The drafts, for when it comes back. Their framing (two lenses, "learning to
+learn ___") predates the 2026-12-15 intro, so they need reworking first:
+- `2026-10-15-how-my-work-fits-together.md`: the long-form "extended view".
+- `2026-10-15-continual-and-meta-learning.md`: the owner's views on where
+  continual learning and meta-learning should go.
+- `2026-09-28-more-signal-than-you-think.md`: taken off the list 2026-10-22.
+
+`blog_links: hide` in a post's frontmatter drops the links to the Writing page
+and feed (the `<!--blog-->` markers in `_templates/post.html`).
 
 ## Hidden things (built, not linked)
 
