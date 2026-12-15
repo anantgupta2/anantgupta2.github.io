@@ -6,19 +6,6 @@
     <description>Longer pieces on my research in continual learning and meta-learning.</description>
     <language>en</language>
     <atom:link href="https://anantgupta2.github.io/feed.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>How my work fits together</title>
-      <link>https://anantgupta2.github.io/blog/how-my-work-fits-together.html</link>
-      <guid isPermaLink="true">https://anantgupta2.github.io/blog/how-my-work-fits-together.html</guid>
-      <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
-      <description>What I study, the two angles I take, and where each project fits.</description>
-    </item>
-    <item>
-      <title>Where I think continual learning and meta-learning should go</title>
-      <link>https://anantgupta2.github.io/blog/continual-and-meta-learning.html</link>
-      <guid isPermaLink="true">https://anantgupta2.github.io/blog/continual-and-meta-learning.html</guid>
-      <pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
-      <description>My views on what comes next in the two areas most of my work sits in.</description>
-    </item>
+
   </channel>
 </rss>
