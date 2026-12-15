@@ -237,11 +237,13 @@
               <h4>Continual Learning in Diffusion Models</h4>
               <p class="card__meta">with Christopher MacLellan</p>
               <p>
-                We show that the empirical Fisher of a diffusion model is rank-1 in low-SNR regimes.
-                Using this, we define a rank-1 EWC penalty and show that, combined with replay, the
-                model forgets less. We then show that this formulation is equivalent to one-step
-                MAML under local approximations, and observe the effect directly: the model
-                re-learns previous tasks faster than other methods.
+                How can a model learn new tasks without forgetting old ones? One approach is to keep
+                updates inside a trust region, as EWC does with the Fisher information. We found that
+                the Fisher of a diffusion model is approximately rank-1, so the full matrix can be
+                replaced with a single vector. Combined with replay, this cheap penalty reduces
+                forgetting by more than half. Under local approximations, it is also equivalent to
+                one-step MAML, so the model re-learns old tasks faster without explicit
+                meta-training.
               </p>
               <p class="card__why">Constraining how much you update is already a form of learning to
                 learn.</p>
@@ -253,14 +255,13 @@
               <h4>Self-Consolidating Language Models</h4>
               <p class="card__meta">with Christopher MacLellan</p>
               <p>
-                The same intuition as the diffusion work, but at LLM scale the Fisher is too
-                  expensive to compute, so SCoL lets the model learn it: meta-RL decides which of
-                  its own layers to change when it absorbs a passage. Trained only on short
-                  contexts, it beats in-context baselines that see the whole passage on LongBench
-                  v2.
+                Maintaining the Fisher is costly, since it needs past data, recomputation and storage.
+                Can that cost be paid upfront instead? SCoL uses meta-reinforcement learning to train
+                a language model to choose which of its layers to update as it learns from new text.
+                The training happens once, so consolidation at test time is cheap. The model never
+                sees the Fisher, yet it tends to choose the layers where the Fisher is high.
               </p>
-              <p class="card__why">Consolidation with autonomy: the model decides where new knowledge
-                goes.</p>
+              <p class="card__why">The model decides for itself where new knowledge goes.</p>
               <p class="card__links"><a href="https://arxiv.org/abs/2605.07076">Preprint</a></p>
             </article>
             <article class="card">
@@ -268,12 +269,12 @@
               <h4>Hierarchical and Incremental Concept Formation</h4>
               <p class="card__meta">with Christopher MacLellan</p>
               <p>
-                Cobweb builds a concept hierarchy incrementally, one example at a time. As a
-                  retrieval index it matches dense encoders and stays robust where kNN collapses;
-                  CobwebTM extends it to lifelong hierarchical topic modeling and matches or beats prior
-                  incremental methods.
+                What should a model keep in external memory? Cobweb builds a concept hierarchy one
+                example at a time. As a retrieval index, it matches dense encoders and stays robust
+                where kNN collapses. CobwebTM extends it to lifelong topic modeling, where it matches
+                or beats prior incremental methods.
               </p>
-              <p class="card__why">The external-memory side: a retrieval structure that is itself
+              <p class="card__why">The external-memory side, a retrieval structure that is itself
                 continual.</p>
               <p class="card__links"><a href="https://arxiv.org/abs/2510.02539">ACS 2025</a><a
                 href="https://aclanthology.org/2026.findings-acl.1753/">ACL Findings 2026</a></p>
@@ -283,11 +284,13 @@
               <h4>Multi-Role Reinforcement Learning</h4>
               <p class="card__meta">ongoing</p>
               <p>
-                One language model is trained in several study roles over the same examples &mdash;
-                  comparing problems, identifying subgoals, explaining. Roles that never produce an
-                  answer still improve answer accuracy.
+                Humans learn more from examples than how to reproduce an answer. A mathematician might
+                abstract a general principle, while a student might break a problem into steps. In
+                multi-role RL, one model learns through several roles, each with its own view of the
+                data and its own objective. The roles transfer knowledge through shared parameters,
+                which improves reasoning on unseen examples and on problem templates outside the
+                training distribution.
               </p>
-              <p class="card__why">People study the same material in several ways; so can a model.</p>
               <p class="card__links"><a href="https://openreview.net/forum?id=G2opIiGYPk">Preprint</a></p>
             </article>
             <article class="card">
@@ -295,12 +298,12 @@
               <h4>Test-Time Compositional Generalization</h4>
               <p class="card__meta">with Christopher MacLellan</p>
               <p>
-                From a single out-of-distribution query, recover concept prototypes by score-based
-                  mode finding across the noise levels of a pretrained diffusion model, then compose
-                  them into a product-of-experts teacher.
+                Humans generalize from little experience by abstracting familiar concepts and composing
+                them in new ways. We elicit this in diffusion models. Following the score function to
+                its modes gives prototypes at different noise levels. Composing the prototypes of a
+                single out-of-distribution image generates new images that combine its attributes in
+                different ways, without fine-tuning.
               </p>
-              <p class="card__why">People compose familiar concepts freely; here a diffusion model
-                does too.</p>
               <p class="card__links"><a href="https://arxiv.org/abs/2605.07078">Preprint</a></p>
             </article>
             <article class="card">
@@ -308,8 +311,9 @@
               <h4>Simulating Student Misconceptions</h4>
               <p class="card__meta">with Vijay Ganesh &middot; ongoing</p>
               <p>
-                Given a specific misconception, can a model produce the wrong answer a real student
-                holding it would produce, in a single turn? A counterfactual generation problem.
+                We simulate single-turn student responses. Given a specific misconception, can a model
+                produce the wrong answer a real student holding it would produce? We frame this as a
+                counterfactual generation problem.
               </p>
               <p class="card__why">Human-like errors can benchmark and train models; here, for grading
                 theoretical computer science, where partial credit is hard.</p>

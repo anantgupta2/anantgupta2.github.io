@@ -68,6 +68,9 @@ If a CSS change doesn't show up, the browser has cached the old stylesheet. Hard
   Workshops & talks.
 - **Never write "under review."** Unpublished work is labeled **Preprint**.
 - **Don't mention papers that are currently under submission.**
+- These two rules are for the site's own text. The CV PDF keeps its
+  "Preprints and Papers Under Review" section; the owner chose not to change
+  it (2026-12-15). Don't flag it again.
 - **Don't invent facts:** dates, DOIs, links, names or numbers. Look them up or
   ask. (Earlier, a DOI and a coauthor's first name were guessed wrong and had to
   be fixed.)
@@ -87,7 +90,7 @@ If a CSS change doesn't show up, the browser has cached the old stylesheet. Hard
 
 - **Describe the core idea of each work, not the owner's personal
   contributions.** Avoid "I designed…" or "I led…".
-- Each card has a short note (`.card__why`) on how the work relates to the
+- Most cards have a short note (`.card__why`) on how the work relates to the
   owner's goals. **Keep it to one line.**
 - **Be concise.** The owner has repeatedly cut wording down. When unsure, write
   less.
@@ -210,15 +213,14 @@ Meta-continual learning and Transfer/composition are retired.
    asked for "beats", but the paper says "outperforms or performs competitively".
 4. **Multi-Role Reinforcement Learning.** Tag: Data efficiency. Its meta line
    is just "ongoing", with no advisor: the project moved from MacLellan to
-   Vijay Ganesh, and the owner chose to drop the "with" (2026-12-15). Note: "People
-   study the same material in several ways; so can a model." (2026-10-22). The card is "with" MacLellan only, and it
-   no longer mentions meta-roles (the model designing its own roles); the owner
+   Vijay Ganesh, and the owner chose to drop the "with" (2026-12-15). No note
+   (dropped 2026-12-15; the description already opens with the human
+   observation). The card no longer mentions meta-roles (the model designing its own roles); the owner
    removed both from the CV (2026-10-22). The paper's author list still includes
    Wei Xu. The paper is "Cross-Task Transfer via Multi-Role Reinforcement Learning". Its
    link is https://openreview.net/forum?id=G2opIiGYPk (owner, 2026-12-15).
-5. **Test-Time Compositional Generalization.** (renamed from "Generation", 2026-10-22) Tag: Composition. Note:
-   "People compose familiar concepts freely; here a diffusion model does too."
-   (2026-10-22).
+5. **Test-Time Compositional Generalization.** (renamed from "Generation", 2026-10-22) Tag: Composition. No note (dropped
+   2026-12-15, like Multi-Role RL).
 6. **Simulating Student Misconceptions** (with Vijay Ganesh). Tag: Human errors.
    The idea: if models can reproduce the errors people make, those errors can
    benchmark and train models. The task is **single-turn**, and the card says so.
@@ -226,6 +228,11 @@ Meta-continual learning and Transfer/composition are retired.
    - *LLMs as Debuggers in Unverifiable Domains* (tag: Human errors) is
      **commented out** in `index.html`. The owner wants it back later.
      Uncomment to restore.
+
+Since 2026-12-15 the card descriptions follow the owner's SoP wording: a
+question or a human observation first, then what we found, in plain sentences
+and with no colons. They use no restriction/transformation framing and do not
+mention meta-roles.
 
 Each card ends with `.card__links` chips pointing to the papers. Keep card titles
 matching the paper names used on `publications.html`.
