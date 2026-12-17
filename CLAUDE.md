@@ -82,6 +82,8 @@ If a CSS change doesn't show up, the browser has cached the old stylesheet. Hard
 - The News dates are confirmed by the owner. Leave them alone.
 - The Putnam 2022 Honorable Mention stays.
 - Contact section only. No meeting scheduler (Calendly etc.).
+- No footer. The owner removed it (name, email, "Built with plain HTML & CSS")
+  on 2026-12-17; pages end with their last section.
 - Contact no longer lists PhD applications as a topic; they are submitted
   (owner, 2026-12-15).
 - The Service section is service only, with no mentoring entries.
