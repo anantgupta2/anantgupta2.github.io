@@ -1320,29 +1320,6 @@ html[data-theme="dark"] .contact__primary {
   padding: 0.35rem 0;
 }
 
-/* ---------- Footer ---------- */
-.footer {
-  padding: 2.5rem 0 3rem;
-  font-size: 0.875rem;
-  color: var(--text-soft);
-}
-
-.footer__inner {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1.5rem;
-  justify-content: space-between;
-  align-items: flex-end;
-}
-
-.footer p {
-  margin: 0;
-}
-
-.footer__meta {
-  font-size: 0.8125rem;
-}
-
 /* ============================================================
    Responsive
    ============================================================ */
