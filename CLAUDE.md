@@ -220,7 +220,10 @@ Meta-continual learning and Transfer/composition are retired.
    observation). The card no longer mentions meta-roles (the model designing its own roles); the owner
    removed both from the CV (2026-10-22). The paper's author list still includes
    Wei Xu. The paper is "Cross-Task Transfer via Multi-Role Reinforcement Learning". Its
-   link is https://openreview.net/forum?id=G2opIiGYPk (owner, 2026-12-15).
+   link is https://openreview.net/forum?id=G2opIiGYPk (owner, 2026-12-15). Accepted to
+   **ICLR 2027** (Main Track, Poster), announced 2026-12-16. iclr.cc lists
+   only "California, April 26-30, 2027", so the venue line says "California,
+   Apr 2027"; add the city once ICLR posts it.
 5. **Test-Time Compositional Generalization.** (renamed from "Generation", 2026-10-22) Tag: Composition. No note (dropped
    2026-12-15, like Multi-Role RL).
 6. **Simulating Student Misconceptions** (Vijay Ganesh; ongoing). Tag: Human errors. No note (owner,
